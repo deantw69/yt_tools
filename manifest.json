@@ -23,12 +23,14 @@
         "src/jump-to-date.js",
         "src/neighbors.js",
         "src/upload-date.js",
-        "src/shorts-date.js"
+        "src/shorts-date.js",
+        "src/not-interested.js"
       ],
       "css": [
         "src/lib/ui.css",
         "src/jump-to-date.css",
-        "src/upload-date.css"
+        "src/upload-date.css",
+        "src/not-interested.css"
       ],
       "run_at": "document_idle",
       "world": "MAIN"

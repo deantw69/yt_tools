@@ -1,0 +1,28 @@
+/* 浮動在縮圖左上角；z-index 高於首頁預覽播放器、低於頂端列（2020） */
+.ytt-not-interested {
+  position: fixed;
+  z-index: 2019;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  font-size: 14px;
+  line-height: 28px;
+  color: #fff;
+  background: rgb(0 0 0 / 0.7);
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.ytt-not-interested[hidden] {
+  display: none;
+}
+
+.ytt-not-interested:hover {
+  background: rgb(0 0 0 / 0.9);
+}
+
+/* 模擬點選單時不讓「⋮」選單閃出來 */
+html.ytt-hide-menu ytd-popup-container tp-yt-iron-dropdown {
+  opacity: 0 !important;
+}
